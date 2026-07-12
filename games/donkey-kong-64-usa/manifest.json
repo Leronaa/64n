@@ -1,0 +1,25 @@
+{
+  "name": "Donkey Kong 64 (USA)",
+  "system": "n64",
+  "file": "donkey-kong-64-usa.zip",
+  "size": 27870280,
+  "md5": "60fb4bb372a4f564396b4c97ee8da082",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "donkey-kong-64-usa.zip.part000",
+      "size": 10485760,
+      "md5": "a69c0b70a5d21d31c89ed57357fdfac9"
+    },
+    {
+      "name": "donkey-kong-64-usa.zip.part001",
+      "size": 10485760,
+      "md5": "bcfa4f17b9a1460ca6e75c76b0a8c87f"
+    },
+    {
+      "name": "donkey-kong-64-usa.zip.part002",
+      "size": 6898760,
+      "md5": "288f06079b06b256bb36e1f4c2f1a0d2"
+    }
+  ]
+}
