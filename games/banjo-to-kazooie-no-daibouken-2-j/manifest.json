@@ -1,0 +1,30 @@
+{
+  "name": "Banjo to Kazooie no Daibouken 2 (J) [!]",
+  "system": "n64",
+  "file": "banjo-to-kazooie-no-daibouken-2-j.zip",
+  "size": 32375149,
+  "md5": "7d65e18586b1e60edcbff40cccb2c9d0",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "banjo-to-kazooie-no-daibouken-2-j.zip.part000",
+      "size": 10485760,
+      "md5": "d4ba8150d5c0a37a272acb6b1bf85db2"
+    },
+    {
+      "name": "banjo-to-kazooie-no-daibouken-2-j.zip.part001",
+      "size": 10485760,
+      "md5": "e1c4d123d89f27ab5e191bef4c57d403"
+    },
+    {
+      "name": "banjo-to-kazooie-no-daibouken-2-j.zip.part002",
+      "size": 10485760,
+      "md5": "a1447f61ab2a7b3dd9373c0562787e4e"
+    },
+    {
+      "name": "banjo-to-kazooie-no-daibouken-2-j.zip.part003",
+      "size": 917869,
+      "md5": "adbedaa4b44051c3d5587404b322a6e3"
+    }
+  ]
+}
