@@ -1,0 +1,25 @@
+{
+  "name": "Shadow Man (Europe) (En,Es,It)",
+  "system": "n64",
+  "file": "shadow-man-europe-en-es-it.zip",
+  "size": 30442767,
+  "md5": "acdbe42a3672ac52c632a3759bc2db88",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "shadow-man-europe-en-es-it.zip.part000",
+      "size": 10485760,
+      "md5": "bca81d1f5e67068829f764289cf0d1d4"
+    },
+    {
+      "name": "shadow-man-europe-en-es-it.zip.part001",
+      "size": 10485760,
+      "md5": "99540bbebf95f7083274c688024b5636"
+    },
+    {
+      "name": "shadow-man-europe-en-es-it.zip.part002",
+      "size": 9471247,
+      "md5": "39a1e062e3ff3609c575e5bd74965524"
+    }
+  ]
+}

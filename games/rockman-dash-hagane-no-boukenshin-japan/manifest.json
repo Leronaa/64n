@@ -1,0 +1,25 @@
+{
+  "name": "Rockman Dash - Hagane no Boukenshin (Japan)",
+  "system": "n64",
+  "file": "rockman-dash-hagane-no-boukenshin-japan.zip",
+  "size": 28083600,
+  "md5": "565462008aa12b225038dd37468ac8fb",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "rockman-dash-hagane-no-boukenshin-japan.zip.part000",
+      "size": 10485760,
+      "md5": "6d38889854efa81dba55a278a5c53e24"
+    },
+    {
+      "name": "rockman-dash-hagane-no-boukenshin-japan.zip.part001",
+      "size": 10485760,
+      "md5": "e009c6c3e11c2f273b4c63c9b5aece41"
+    },
+    {
+      "name": "rockman-dash-hagane-no-boukenshin-japan.zip.part002",
+      "size": 7112080,
+      "md5": "09c905f154d7f78acf31f964242c55b3"
+    }
+  ]
+}
