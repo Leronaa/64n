@@ -1,0 +1,25 @@
+{
+  "name": "Indiana Jones and the Infernal Machine (U) [!]",
+  "system": "n64",
+  "file": "indiana-jones-and-the-infernal-machine-u.zip",
+  "size": 27537246,
+  "md5": "065b1715b64689be042af145d40d7502",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "indiana-jones-and-the-infernal-machine-u.zip.part000",
+      "size": 10485760,
+      "md5": "645af2ecea01d1f33b8f94844a96ecb1"
+    },
+    {
+      "name": "indiana-jones-and-the-infernal-machine-u.zip.part001",
+      "size": 10485760,
+      "md5": "919b4cf1d03915e8f4fa4dfd7b7363d7"
+    },
+    {
+      "name": "indiana-jones-and-the-infernal-machine-u.zip.part002",
+      "size": 6565726,
+      "md5": "0341558c4b48f2dcb05ec27f75c95df3"
+    }
+  ]
+}

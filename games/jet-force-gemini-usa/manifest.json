@@ -1,0 +1,25 @@
+{
+  "name": "Jet Force Gemini (USA)",
+  "system": "n64",
+  "file": "jet-force-gemini-usa.zip",
+  "size": 29868931,
+  "md5": "c9aea05a966158ce0511e5c3771830be",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "jet-force-gemini-usa.zip.part000",
+      "size": 10485760,
+      "md5": "dfb1903caccc8b42c3561ef6449d13c6"
+    },
+    {
+      "name": "jet-force-gemini-usa.zip.part001",
+      "size": 10485760,
+      "md5": "6c2b69088a3978fbf8b540a7833ba895"
+    },
+    {
+      "name": "jet-force-gemini-usa.zip.part002",
+      "size": 8897411,
+      "md5": "00d4a85f25a574c0b5ebf921f7e65298"
+    }
+  ]
+}

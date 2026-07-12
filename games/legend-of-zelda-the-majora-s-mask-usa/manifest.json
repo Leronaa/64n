@@ -1,0 +1,25 @@
+{
+  "name": "Legend of Zelda, The - Majora's Mask (USA)",
+  "system": "n64",
+  "file": "legend-of-zelda-the-majora-s-mask-usa.zip",
+  "size": 27831073,
+  "md5": "3927c019222126322b4d347962ad24fd",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "legend-of-zelda-the-majora-s-mask-usa.zip.part000",
+      "size": 10485760,
+      "md5": "ab4eed9b916825537b6d21e8f130db48"
+    },
+    {
+      "name": "legend-of-zelda-the-majora-s-mask-usa.zip.part001",
+      "size": 10485760,
+      "md5": "ac8ebd3a1b9570c99e27df4343dc7f86"
+    },
+    {
+      "name": "legend-of-zelda-the-majora-s-mask-usa.zip.part002",
+      "size": 6859553,
+      "md5": "82cef40dafdab77e00411013bfc10838"
+    }
+  ]
+}
