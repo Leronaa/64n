@@ -1,0 +1,25 @@
+{
+  "name": "Turok 2 - Seeds of Evil (USA)",
+  "system": "n64",
+  "file": "turok-2-seeds-of-evil-usa.zip",
+  "size": 30036550,
+  "md5": "267225dd7ba92481728753cdd7beffdd",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "turok-2-seeds-of-evil-usa.zip.part000",
+      "size": 10485760,
+      "md5": "398ae86a0abbe201f59e272e5f27c69e"
+    },
+    {
+      "name": "turok-2-seeds-of-evil-usa.zip.part001",
+      "size": 10485760,
+      "md5": "a86569a739cfec3d70c9d471a8eeab82"
+    },
+    {
+      "name": "turok-2-seeds-of-evil-usa.zip.part002",
+      "size": 9065030,
+      "md5": "4aa09897295ea4455422c3973426ed47"
+    }
+  ]
+}
