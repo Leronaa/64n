@@ -1,0 +1,25 @@
+{
+  "name": "Mickey's Speedway USA (U) [!]",
+  "system": "n64",
+  "file": "mickey-s-speedway-usa-u.zip",
+  "size": 22631640,
+  "md5": "51aa6350cad0fca7530a6df52617f9d3",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mickey-s-speedway-usa-u.zip.part000",
+      "size": 10485760,
+      "md5": "e51f9e562738805c3eac4cfa370bda93"
+    },
+    {
+      "name": "mickey-s-speedway-usa-u.zip.part001",
+      "size": 10485760,
+      "md5": "ad885bd472d1b9bf93feee4950d943e7"
+    },
+    {
+      "name": "mickey-s-speedway-usa-u.zip.part002",
+      "size": 1660120,
+      "md5": "0809b391a34ab909663763d1aac58beb"
+    }
+  ]
+}
