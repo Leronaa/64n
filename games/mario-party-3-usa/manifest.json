@@ -1,0 +1,25 @@
+{
+  "name": "Mario Party 3 (USA)",
+  "system": "n64",
+  "file": "mario-party-3-usa.zip",
+  "size": 25885408,
+  "md5": "b43a8b1737a3a9d1f779c81dd9fb4431",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mario-party-3-usa.zip.part000",
+      "size": 10485760,
+      "md5": "caffb0d8b82d400394f95bd4f8bb8fd9"
+    },
+    {
+      "name": "mario-party-3-usa.zip.part001",
+      "size": 10485760,
+      "md5": "647b6dfa88e1edd355b736ce7d3a9247"
+    },
+    {
+      "name": "mario-party-3-usa.zip.part002",
+      "size": 4913888,
+      "md5": "95e735543919195a4efaaff1a880a93f"
+    }
+  ]
+}

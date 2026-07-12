@@ -1,0 +1,25 @@
+{
+  "name": "Mario Party 3 (Europe) (En,Fr,De,Es)",
+  "system": "n64",
+  "file": "mario-party-3-europe-en-fr-de-es.zip",
+  "size": 25791615,
+  "md5": "ef932932947a40abb1d619410233aa0a",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mario-party-3-europe-en-fr-de-es.zip.part000",
+      "size": 10485760,
+      "md5": "c2169cff986ea314f5692e3a58db5cc2"
+    },
+    {
+      "name": "mario-party-3-europe-en-fr-de-es.zip.part001",
+      "size": 10485760,
+      "md5": "14206330c8ce62b49bc1e646318ea852"
+    },
+    {
+      "name": "mario-party-3-europe-en-fr-de-es.zip.part002",
+      "size": 4820095,
+      "md5": "70cedb3047ef1a62dc40d8fb1d5df6a0"
+    }
+  ]
+}

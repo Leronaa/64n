@@ -1,0 +1,25 @@
+{
+  "name": "Mario Story (J) [!]",
+  "system": "n64",
+  "file": "mario-story-j.zip",
+  "size": 23099342,
+  "md5": "3d0d8b23954d07377e0426fb278d6d81",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mario-story-j.zip.part000",
+      "size": 10485760,
+      "md5": "ad764bc395dce5192f4c2c5f2ff58164"
+    },
+    {
+      "name": "mario-story-j.zip.part001",
+      "size": 10485760,
+      "md5": "3580e3a3ee79737c05f9776ed5dd0c89"
+    },
+    {
+      "name": "mario-story-j.zip.part002",
+      "size": 2127822,
+      "md5": "25cddb06e0e7bffc802091190fe73cf5"
+    }
+  ]
+}

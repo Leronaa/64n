@@ -1,0 +1,25 @@
+{
+  "name": "Mega Man 64 (USA)",
+  "system": "n64",
+  "file": "mega-man-64-usa.zip",
+  "size": 28370327,
+  "md5": "0faf70b28f708d13f30a37c9d3b05a61",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mega-man-64-usa.zip.part000",
+      "size": 10485760,
+      "md5": "3b179b9f355c9021dec1fed086bd7b77"
+    },
+    {
+      "name": "mega-man-64-usa.zip.part001",
+      "size": 10485760,
+      "md5": "796ff8e8150ee3ecd2a21729a6fef472"
+    },
+    {
+      "name": "mega-man-64-usa.zip.part002",
+      "size": 7398807,
+      "md5": "b36154d7e902428a2221e18c521b24ad"
+    }
+  ]
+}
