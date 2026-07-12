@@ -1,0 +1,25 @@
+{
+  "name": "Spider-Man (USA)",
+  "system": "n64",
+  "file": "spider-man-usa.zip",
+  "size": 28930614,
+  "md5": "e25996ba10a0b45e32d3484ef2f0a53b",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "spider-man-usa.zip.part000",
+      "size": 10485760,
+      "md5": "14ad0f0d80f5a776fabb46cf9fbfeb48"
+    },
+    {
+      "name": "spider-man-usa.zip.part001",
+      "size": 10485760,
+      "md5": "9cbb228c10cf76c572e595d3d84c558f"
+    },
+    {
+      "name": "spider-man-usa.zip.part002",
+      "size": 7959094,
+      "md5": "b8eb65522ae0ab0f3a4f1510e26d5ea4"
+    }
+  ]
+}

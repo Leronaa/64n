@@ -1,0 +1,25 @@
+{
+  "name": "Star Wars Episode I - Racer (USA)",
+  "system": "n64",
+  "file": "star-wars-episode-i-racer-usa.zip",
+  "size": 25619056,
+  "md5": "4d863dbe9cb072bc56986248403d7130",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "star-wars-episode-i-racer-usa.zip.part000",
+      "size": 10485760,
+      "md5": "5da5aa0aaa4f42dbeb491e05789d87fd"
+    },
+    {
+      "name": "star-wars-episode-i-racer-usa.zip.part001",
+      "size": 10485760,
+      "md5": "fc14e60a2b969848ac9bc4c795f240c0"
+    },
+    {
+      "name": "star-wars-episode-i-racer-usa.zip.part002",
+      "size": 4647536,
+      "md5": "105c39620daa868244c4a95ec8dde24f"
+    }
+  ]
+}
