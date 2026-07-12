@@ -1,0 +1,25 @@
+{
+  "name": "Legend of Zelda, The - Ocarina of Time (USA)",
+  "system": "n64",
+  "file": "legend-of-zelda-the-ocarina-of-time-usa.zip",
+  "size": 26999427,
+  "md5": "77d65fe15dc2ee065268a382d96d40bc",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-usa.zip.part000",
+      "size": 10485760,
+      "md5": "fc39c3bf3d3de8c761d4c819df41cb55"
+    },
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-usa.zip.part001",
+      "size": 10485760,
+      "md5": "cc3e16be87343461199b25c9ef36b5bf"
+    },
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-usa.zip.part002",
+      "size": 6027907,
+      "md5": "b1d9de050918d8f6bf1723988e117a01"
+    }
+  ]
+}

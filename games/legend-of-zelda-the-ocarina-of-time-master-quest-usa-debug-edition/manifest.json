@@ -1,0 +1,30 @@
+{
+  "name": "Legend of Zelda, The - Ocarina of Time - Master Quest (USA) (Debug Edition)",
+  "system": "n64",
+  "file": "legend-of-zelda-the-ocarina-of-time-master-quest-usa-debug-edition.zip",
+  "size": 32123359,
+  "md5": "14f54ead911c66c750eae1d7ac302d1e",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-master-quest-usa-debug-edition.zip.part000",
+      "size": 10485760,
+      "md5": "e99b0d5fa3e2e6ba3f8687fffde192fa"
+    },
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-master-quest-usa-debug-edition.zip.part001",
+      "size": 10485760,
+      "md5": "6205eaaf241a7b9624ad7bb18a0ea400"
+    },
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-master-quest-usa-debug-edition.zip.part002",
+      "size": 10485760,
+      "md5": "cceb1949e5cd1be8d6bbda0a2c2718e1"
+    },
+    {
+      "name": "legend-of-zelda-the-ocarina-of-time-master-quest-usa-debug-edition.zip.part003",
+      "size": 666079,
+      "md5": "d1121122c339740f25998e073bb4302f"
+    }
+  ]
+}
