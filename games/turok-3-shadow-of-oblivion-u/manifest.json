@@ -1,0 +1,25 @@
+{
+  "name": "Turok 3 - Shadow of Oblivion (U) [!]",
+  "system": "n64",
+  "file": "turok-3-shadow-of-oblivion-u.zip",
+  "size": 27980427,
+  "md5": "105e245b000319880813e8e592766d52",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "turok-3-shadow-of-oblivion-u.zip.part000",
+      "size": 10485760,
+      "md5": "346329bf0f6c39c1b5620f422c317e3a"
+    },
+    {
+      "name": "turok-3-shadow-of-oblivion-u.zip.part001",
+      "size": 10485760,
+      "md5": "e76024a50dfe1f729aefc28dec92994b"
+    },
+    {
+      "name": "turok-3-shadow-of-oblivion-u.zip.part002",
+      "size": 7008907,
+      "md5": "92b220458905f65666171cb67f3384ea"
+    }
+  ]
+}

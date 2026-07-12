@@ -1,0 +1,25 @@
+{
+  "name": "WWF Attitude (USA)",
+  "system": "n64",
+  "file": "wwf-attitude-usa.zip",
+  "size": 30841345,
+  "md5": "761157966aa078cf995c5c08254f444a",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "wwf-attitude-usa.zip.part000",
+      "size": 10485760,
+      "md5": "839e15a1c955dd867bb5bd3a1be01dc1"
+    },
+    {
+      "name": "wwf-attitude-usa.zip.part001",
+      "size": 10485760,
+      "md5": "0717b2a0486c51b55e7be2c0e1de72ec"
+    },
+    {
+      "name": "wwf-attitude-usa.zip.part002",
+      "size": 9869825,
+      "md5": "c1eaec755380a57bb3af185c27121532"
+    }
+  ]
+}
