@@ -1,0 +1,25 @@
+{
+  "name": "40 Winks (Europe) (En,Es,It) (Proto)",
+  "system": "n64",
+  "file": "40-winks-europe-en-es-it-proto.zip",
+  "size": 29942397,
+  "md5": "ac351d9c57d5f5952d889826236d2afe",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "40-winks-europe-en-es-it-proto.zip.part000",
+      "size": 10485760,
+      "md5": "8221a4d18d558869d7e4854f7677e076"
+    },
+    {
+      "name": "40-winks-europe-en-es-it-proto.zip.part001",
+      "size": 10485760,
+      "md5": "b6344ad26b7bc76542d47f60393f7164"
+    },
+    {
+      "name": "40-winks-europe-en-es-it-proto.zip.part002",
+      "size": 8970877,
+      "md5": "2a676477940dbff16b85ad43dbe32ea0"
+    }
+  ]
+}

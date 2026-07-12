@@ -1,0 +1,25 @@
+{
+  "name": "007 - The World Is Not Enough (Europe) (En,Fr,De)",
+  "system": "n64",
+  "file": "007-the-world-is-not-enough-europe-en-fr-de.zip",
+  "size": 26604702,
+  "md5": "3c14e13bec6d22d4db49609dbcda998a",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "007-the-world-is-not-enough-europe-en-fr-de.zip.part000",
+      "size": 10485760,
+      "md5": "ef8af7ce9babad49afd3f8fa400f9bb1"
+    },
+    {
+      "name": "007-the-world-is-not-enough-europe-en-fr-de.zip.part001",
+      "size": 10485760,
+      "md5": "57f73fb169e02deb0e1972103c31b1f6"
+    },
+    {
+      "name": "007-the-world-is-not-enough-europe-en-fr-de.zip.part002",
+      "size": 5633182,
+      "md5": "28fb24a76bfd0db50da822170f2a7721"
+    }
+  ]
+}

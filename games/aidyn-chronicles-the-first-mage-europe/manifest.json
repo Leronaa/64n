@@ -1,0 +1,25 @@
+{
+  "name": "Aidyn Chronicles - The First Mage (Europe)",
+  "system": "n64",
+  "file": "aidyn-chronicles-the-first-mage-europe.zip",
+  "size": 30379273,
+  "md5": "1d38cc803a27edb60652bd896dfa440b",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "aidyn-chronicles-the-first-mage-europe.zip.part000",
+      "size": 10485760,
+      "md5": "2c761b15d6535ebc315fc047eed42c37"
+    },
+    {
+      "name": "aidyn-chronicles-the-first-mage-europe.zip.part001",
+      "size": 10485760,
+      "md5": "42f9e5f81486aee5f129506a9be231e2"
+    },
+    {
+      "name": "aidyn-chronicles-the-first-mage-europe.zip.part002",
+      "size": 9407753,
+      "md5": "54b926a151383a52a39571bc24d39a0f"
+    }
+  ]
+}
