@@ -1,0 +1,30 @@
+{
+  "name": "Ogre Battle 64 - Person of Lordly Caliber (USA)",
+  "system": "n64",
+  "file": "ogre-battle-64-person-of-lordly-caliber-usa.zip",
+  "size": 35806344,
+  "md5": "dee74634c8b86f2b58fd2f4d79817bf7",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "ogre-battle-64-person-of-lordly-caliber-usa.zip.part000",
+      "size": 10485760,
+      "md5": "bf261a04ddd96ea29c08dd45a234b3b3"
+    },
+    {
+      "name": "ogre-battle-64-person-of-lordly-caliber-usa.zip.part001",
+      "size": 10485760,
+      "md5": "dad1b96fbc4b79a9fceeb58df1d64de1"
+    },
+    {
+      "name": "ogre-battle-64-person-of-lordly-caliber-usa.zip.part002",
+      "size": 10485760,
+      "md5": "59e836868b7572bba247120e28173bd3"
+    },
+    {
+      "name": "ogre-battle-64-person-of-lordly-caliber-usa.zip.part003",
+      "size": 4349064,
+      "md5": "fb81cce9235e31fe56b63e50f801220b"
+    }
+  ]
+}

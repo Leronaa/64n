@@ -1,0 +1,25 @@
+{
+  "name": "Pokemon Puzzle League (U) [!]",
+  "system": "n64",
+  "file": "pokemon-puzzle-league-u.zip",
+  "size": 22670547,
+  "md5": "015a474e25aaf14ccc29044938093595",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pokemon-puzzle-league-u.zip.part000",
+      "size": 10485760,
+      "md5": "33ff0dfabb3a336daef4956a93d1de93"
+    },
+    {
+      "name": "pokemon-puzzle-league-u.zip.part001",
+      "size": 10485760,
+      "md5": "2cc40d3dc68797de45e15423f39aab74"
+    },
+    {
+      "name": "pokemon-puzzle-league-u.zip.part002",
+      "size": 1699027,
+      "md5": "5deb21f8d1acd53480e1ad20eee6a6fc"
+    }
+  ]
+}

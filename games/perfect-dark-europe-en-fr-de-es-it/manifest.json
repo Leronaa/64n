@@ -1,0 +1,25 @@
+{
+  "name": "Perfect Dark (Europe) (En,Fr,De,Es,It)",
+  "system": "n64",
+  "file": "perfect-dark-europe-en-fr-de-es-it.zip",
+  "size": 30376522,
+  "md5": "feb1319128e3f3dd226db8f2d54a8404",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "perfect-dark-europe-en-fr-de-es-it.zip.part000",
+      "size": 10485760,
+      "md5": "cc118db1303ab7de23cf558881d7429a"
+    },
+    {
+      "name": "perfect-dark-europe-en-fr-de-es-it.zip.part001",
+      "size": 10485760,
+      "md5": "c96dea6cd0f835f373fa58dd9edff7c4"
+    },
+    {
+      "name": "perfect-dark-europe-en-fr-de-es-it.zip.part002",
+      "size": 9405002,
+      "md5": "1a2723b8e405cd82c9b6330a6e1a8b13"
+    }
+  ]
+}
