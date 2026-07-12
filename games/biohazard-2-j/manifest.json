@@ -1,0 +1,45 @@
+{
+  "name": "Biohazard 2 (J) [!]",
+  "system": "n64",
+  "file": "biohazard-2-j.zip",
+  "size": 65243058,
+  "md5": "cb72f527d59aee1bf60e256f321d98d3",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "biohazard-2-j.zip.part000",
+      "size": 10485760,
+      "md5": "16e6973227085d4b3f30e3366e8cd38b"
+    },
+    {
+      "name": "biohazard-2-j.zip.part001",
+      "size": 10485760,
+      "md5": "709b3830fbdb57864b3ad22ff62b0753"
+    },
+    {
+      "name": "biohazard-2-j.zip.part002",
+      "size": 10485760,
+      "md5": "58c524ed0c201ca38f52ec7b914cc6dc"
+    },
+    {
+      "name": "biohazard-2-j.zip.part003",
+      "size": 10485760,
+      "md5": "02b716b51ce5bd32c8d4748f6cc176e3"
+    },
+    {
+      "name": "biohazard-2-j.zip.part004",
+      "size": 10485760,
+      "md5": "649cb770d9e49fa6a27f3908aa4ecb1d"
+    },
+    {
+      "name": "biohazard-2-j.zip.part005",
+      "size": 10485760,
+      "md5": "cea80c2b4570e480a41a3a8f1ab978bd"
+    },
+    {
+      "name": "biohazard-2-j.zip.part006",
+      "size": 2328498,
+      "md5": "d1dd165290eac822dce1330dd54162de"
+    }
+  ]
+}
