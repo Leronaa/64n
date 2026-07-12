@@ -1,0 +1,40 @@
+{
+  "name": "Conker's Bad Fur Day (USA)",
+  "system": "n64",
+  "file": "conker-s-bad-fur-day-usa.zip",
+  "size": 61569210,
+  "md5": "8e319fffa1074b4cea8a54a26ea4c918",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part000",
+      "size": 10485760,
+      "md5": "96f6fde3cf8563ab2fd1e024e706a6d8"
+    },
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part001",
+      "size": 10485760,
+      "md5": "b2fcf79378bb2cc38776f61e9397392a"
+    },
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part002",
+      "size": 10485760,
+      "md5": "cc5b83599c61a2b07c9ffcfe21d89dc1"
+    },
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part003",
+      "size": 10485760,
+      "md5": "ed267532957b9ec5bfa9d3133d81c72a"
+    },
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part004",
+      "size": 10485760,
+      "md5": "4cc44b867cad716a59694fca49df3803"
+    },
+    {
+      "name": "conker-s-bad-fur-day-usa.zip.part005",
+      "size": 9140410,
+      "md5": "27fe7f527101b5015653adbe383a726a"
+    }
+  ]
+}
