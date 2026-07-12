@@ -1,0 +1,35 @@
+{
+  "name": "Pokemon Stadium 2 (USA)",
+  "system": "n64",
+  "file": "pokemon-stadium-2-usa.zip",
+  "size": 49918838,
+  "md5": "3492c273fb942002cfaec1ef9a1235a2",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pokemon-stadium-2-usa.zip.part000",
+      "size": 10485760,
+      "md5": "68fe0a70e5a8e5ba0c379b3c9dd99aae"
+    },
+    {
+      "name": "pokemon-stadium-2-usa.zip.part001",
+      "size": 10485760,
+      "md5": "25c8396bdd5d12d884bcdf9dfa36a9d1"
+    },
+    {
+      "name": "pokemon-stadium-2-usa.zip.part002",
+      "size": 10485760,
+      "md5": "5d4035e311cffe5e959c5e602d211daf"
+    },
+    {
+      "name": "pokemon-stadium-2-usa.zip.part003",
+      "size": 10485760,
+      "md5": "63da3dae50088497a01e72e1118e420c"
+    },
+    {
+      "name": "pokemon-stadium-2-usa.zip.part004",
+      "size": 7975798,
+      "md5": "a02ef40bded36d1787db9d8b430d8524"
+    }
+  ]
+}

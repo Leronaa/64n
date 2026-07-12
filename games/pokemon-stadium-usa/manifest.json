@@ -1,0 +1,25 @@
+{
+  "name": "Pokemon Stadium (USA)",
+  "system": "n64",
+  "file": "pokemon-stadium-usa.zip",
+  "size": 27807679,
+  "md5": "1dcd66ac18acd11c3cf50837c52ecef0",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pokemon-stadium-usa.zip.part000",
+      "size": 10485760,
+      "md5": "cce3736931f81255fa3a1dda7580f905"
+    },
+    {
+      "name": "pokemon-stadium-usa.zip.part001",
+      "size": 10485760,
+      "md5": "d2d20b08592531f46709a1c31bb71c00"
+    },
+    {
+      "name": "pokemon-stadium-usa.zip.part002",
+      "size": 6836159,
+      "md5": "84683a035223af8c519abbfa1f0484e6"
+    }
+  ]
+}
