@@ -1,0 +1,25 @@
+{
+  "name": "Duke Nukem - ZER0 H0UR (U) [!]",
+  "system": "n64",
+  "file": "duke-nukem-zer0-h0ur-u.zip",
+  "size": 24966029,
+  "md5": "17f159d1baca5fb6359a5ac61d14a5d4",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "duke-nukem-zer0-h0ur-u.zip.part000",
+      "size": 10485760,
+      "md5": "9edd9c8f4a370a36d01998596ccae21d"
+    },
+    {
+      "name": "duke-nukem-zer0-h0ur-u.zip.part001",
+      "size": 10485760,
+      "md5": "57ecc1a285cfa1406a0be6e7fe8ea248"
+    },
+    {
+      "name": "duke-nukem-zer0-h0ur-u.zip.part002",
+      "size": 3994509,
+      "md5": "87b3180079e0aaa22a3d3cad9d166f63"
+    }
+  ]
+}
