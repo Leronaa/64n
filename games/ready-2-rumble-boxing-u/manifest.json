@@ -1,0 +1,25 @@
+{
+  "name": "Ready 2 Rumble Boxing (U) [!]",
+  "system": "n64",
+  "file": "ready-2-rumble-boxing-u.zip",
+  "size": 30183365,
+  "md5": "66498182e649a2ecfabe341ae570a02a",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "ready-2-rumble-boxing-u.zip.part000",
+      "size": 10485760,
+      "md5": "2292f2557daed3f4d85fe1822654b4bf"
+    },
+    {
+      "name": "ready-2-rumble-boxing-u.zip.part001",
+      "size": 10485760,
+      "md5": "114170955bbd6b6085c67c8dd76fbc9e"
+    },
+    {
+      "name": "ready-2-rumble-boxing-u.zip.part002",
+      "size": 9211845,
+      "md5": "43ffcd8735529bde3ea72b67826062d8"
+    }
+  ]
+}

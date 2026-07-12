@@ -1,0 +1,45 @@
+{
+  "name": "Resident Evil 2 (USA) (Rev A)",
+  "system": "n64",
+  "file": "resident-evil-2-usa-rev-a.zip",
+  "size": 65312017,
+  "md5": "07405f02b3b8407491bf793921b7c10a",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part000",
+      "size": 10485760,
+      "md5": "48280d32fb7d71f01deaf7469e0c80ee"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part001",
+      "size": 10485760,
+      "md5": "db8f594ae1f90180fe2bc97bb3df61bb"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part002",
+      "size": 10485760,
+      "md5": "4a5ee1d34265066eecb6523a537139ca"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part003",
+      "size": 10485760,
+      "md5": "7f3c9465fbb66c759ae2cfba0b125313"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part004",
+      "size": 10485760,
+      "md5": "fd99a2d228cb8fe85e9829be37ef1c75"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part005",
+      "size": 10485760,
+      "md5": "25d9c47c4d7fef21e775ecff7229fb07"
+    },
+    {
+      "name": "resident-evil-2-usa-rev-a.zip.part006",
+      "size": 2397457,
+      "md5": "b4bfba73a8d442ed6e98a45c3dd5fd85"
+    }
+  ]
+}
