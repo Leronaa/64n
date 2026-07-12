@@ -1,0 +1,25 @@
+{
+  "name": "WWF WrestleMania 2000 (USA)",
+  "system": "n64",
+  "file": "wwf-wrestlemania-2000-usa.zip",
+  "size": 22610154,
+  "md5": "5f9b8301da8c31ad5b3d3cac5df36622",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "wwf-wrestlemania-2000-usa.zip.part000",
+      "size": 10485760,
+      "md5": "cd4a0f64d0a1d903a4d233412824636f"
+    },
+    {
+      "name": "wwf-wrestlemania-2000-usa.zip.part001",
+      "size": 10485760,
+      "md5": "b4adc6c9d2c231fb290f64f79c61df8d"
+    },
+    {
+      "name": "wwf-wrestlemania-2000-usa.zip.part002",
+      "size": 1638634,
+      "md5": "b4bd4a9b74c595f20015ce003133538e"
+    }
+  ]
+}
