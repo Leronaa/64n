@@ -1,7 +1,7 @@
 # Nintendo 64 CDN library
 
-This repository hosts 176 emulator-ready games. `config.json`
-contains commit-pinned jsDelivr links and Google's Android test interstitial ID.
+This repository hosts 176 emulator-ready game assets. Runtime app
+configurations are hosted separately on CloudFront.
 
 Large ROMs are split into 10 MiB chunks with checksum manifests. Every served
 file is below 20 MiB. Independent orphan branches keep each jsDelivr package
